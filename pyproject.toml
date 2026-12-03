@@ -39,7 +39,7 @@ isort = "^9.0.2"
 dill = "^0.4.1"
 pyenchant = "^3.2.2"
 types-pyyaml = "^6.0.12.20260518"
-types-psutil = "^7.2.2.20261111"
+types-psutil = "^7.2.2.20261122"
 types-regex = "^2026.11.19.20261119"
 types-python-xlib = "^0.33"
 
