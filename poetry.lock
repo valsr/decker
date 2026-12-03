@@ -1674,14 +1674,14 @@ files = [
 
 [[package]]
 name = "types-python-xlib"
-version = "0.33.0.20261101"
+version = "0.33.0.20261122"
 description = "Typing stubs for python-xlib"
 optional = false
 python-versions = ">=3.10"
 groups = ["dev"]
 files = [
-    {file = "types_python_xlib-0.33.0.20261101-py3-none-any.whl", hash = "sha256:ab7e759d74649311625aff075b20ed95ca7cf8ed83ad8c964177150cbd69006f"},
-    {file = "types_python_xlib-0.33.0.20261101.tar.gz", hash = "sha256:78984c316f71c4315263988620eacb3eb1b316bd59a8f12818a46aba602c5766"},
+    {file = "types_python_xlib-0.33.0.20261122-py3-none-any.whl", hash = "sha256:0325f0fa76b2f78c6d8357cc2bf646c79abd65b64eabe84b2d4d846de72bfdd6"},
+    {file = "types_python_xlib-0.33.0.20261122.tar.gz", hash = "sha256:2ff98954265de77f030c41e3cb904692927835c40e83deab9285bcee2ff6b05f"},
 ]
 
 [[package]]
